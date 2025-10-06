@@ -7,6 +7,6 @@ ssh-copy-id root@159.89.29.221
 
 ## 01 Ngix
 ```linux
-ansible-playbook -i inventory.yml nginx.yml
-ansible-playbook -i inventory.yml sync.yml
+ansible-playbook -i inventory.ini nginx.yml
+ansible-playbook -i inventory.ini sync.yml
 ```
