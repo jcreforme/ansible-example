@@ -1,11 +1,13 @@
 - hosts: web
+  vars:
+    domain: ec2-3-16-152-189.us-east-2.compute.amazonaws.com
   tasks:
-  - name: "sync website"
-    synchronize:
-      src: site/
-      dest: /var/www/{{ domain }}
-      archive: no
-      checksum: yes
-      recursive: yes
-      delete: yes
-    become: no
+    - name: "sync website"
+      synchronize:
+        src: site/
+        dest: /var/www/{{ domain }}
+        archive: no
+        checksum: yes
+        recursive: yes
+        delete: yes
+      become: no
